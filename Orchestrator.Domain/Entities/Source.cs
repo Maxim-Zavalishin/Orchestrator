@@ -18,22 +18,17 @@ public class Source : BaseEntity
 	public string Path { get; set; } = null!;
 
 	/// <summary>
-	/// Последняя запущенная задача индексации.
+	/// Статус источника (NeverIndexed, Indexing, Indexed, Failed).
 	/// </summary>
-	public IndexJob? LastJob { get; set; }
+	public SourceStatus? Status { get; set; }
 
 	/// <summary>
-	/// Id последней задачи индексации.
+	/// Список задач индексации для источника.
 	/// </summary>
-	public Guid? LastJobId { get; set; }
-
+	public ICollection<IndexJob>? Jobs { get; set; } = new List<IndexJob>();
+	
 	/// <summary>
-	/// Статус источника (NeverIndexed, Indexed, Indexing, Failed).
+	/// Пометка на удаление.
 	/// </summary>
-	public SourceStatus Status { get; set; }
-
-	/// <summary>
-	/// Мягкое удаление.
-	/// </summary>
-	public bool IsDeleted { get; set; } = false;
+	public bool IsDMark { get; set; } = false;
 }
