@@ -13,10 +13,10 @@ public abstract class BaseEntity
 	/// <summary>
 	/// Дата и время создания сущности.
 	/// </summary>
-	public DateTime CreatedAtUtc { get; set; }
+	public DateTime CreatedAt { get; set; }
 
 	/// <summary>
 	/// Дата и время последнего обновления сущности.
 	/// </summary>
-	public DateTime? UpdatedAtUtc { get; set; }
+	public DateTime? UpdatedAt { get; set; }
 }
