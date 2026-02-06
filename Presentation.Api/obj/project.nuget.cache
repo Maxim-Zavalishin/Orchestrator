@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "UE97oTHRR0Q=",
+  "success": true,
+  "projectFilePath": "D:\\C#\\JobTest\\StereosGroup\\Orchestrator\\Presentation.Api\\Presentation.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Maksim\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.0\\microsoft.aspnetcore.openapi.9.0.0.nupkg.sha512",
+    "C:\\Users\\Maksim\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

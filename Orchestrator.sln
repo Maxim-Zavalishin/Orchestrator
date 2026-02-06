@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{B51B3ADC-3223-4CE8-B731-1F42AE55D525}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{C2F1EC52-9884-4756-80B2-07EB396D89AD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{C9178DFD-4D7C-4DB3-B7DA-49F1E4907F28}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Presentation.Api", "Presentation.Api\Presentation.Api.csproj", "{D7D6115F-52C6-4A50-B903-25C01FD58B7F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Orchestrator.DAL", "Orchestrator.DAL\Orchestrator.DAL.csproj", "{5E3628BD-A0D7-4259-B304-6102D5083D86}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Orchestrator.Application", "Orchestrator.Application\Orchestrator.Application.csproj", "{5389BF8F-4E70-4BF0-9C90-E3856527EF0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Orchestrator.Domain", "Orchestrator.Domain\Orchestrator.Domain.csproj", "{5D3972CF-B181-4F27-97CD-EA93582FC42B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D7D6115F-52C6-4A50-B903-25C01FD58B7F} = {C9178DFD-4D7C-4DB3-B7DA-49F1E4907F28}
+		{5E3628BD-A0D7-4259-B304-6102D5083D86} = {C2F1EC52-9884-4756-80B2-07EB396D89AD}
+		{5389BF8F-4E70-4BF0-9C90-E3856527EF0B} = {B51B3ADC-3223-4CE8-B731-1F42AE55D525}
+		{5D3972CF-B181-4F27-97CD-EA93582FC42B} = {B51B3ADC-3223-4CE8-B731-1F42AE55D525}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D7D6115F-52C6-4A50-B903-25C01FD58B7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7D6115F-52C6-4A50-B903-25C01FD58B7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7D6115F-52C6-4A50-B903-25C01FD58B7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7D6115F-52C6-4A50-B903-25C01FD58B7F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E3628BD-A0D7-4259-B304-6102D5083D86}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E3628BD-A0D7-4259-B304-6102D5083D86}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E3628BD-A0D7-4259-B304-6102D5083D86}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E3628BD-A0D7-4259-B304-6102D5083D86}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5389BF8F-4E70-4BF0-9C90-E3856527EF0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5389BF8F-4E70-4BF0-9C90-E3856527EF0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5389BF8F-4E70-4BF0-9C90-E3856527EF0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5389BF8F-4E70-4BF0-9C90-E3856527EF0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D3972CF-B181-4F27-97CD-EA93582FC42B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D3972CF-B181-4F27-97CD-EA93582FC42B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D3972CF-B181-4F27-97CD-EA93582FC42B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D3972CF-B181-4F27-97CD-EA93582FC42B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
